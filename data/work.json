@@ -1,6 +1,15 @@
 {
  "repos": [
   {
+   "name": "pikionis",
+   "description": "My GitHub profile. Its cards are SVG, drawn by one Python script from my contributions and projects, and refreshed every morning by a GitHub Action.",
+   "language": "Python",
+   "languages": [],
+   "topics": [],
+   "pushed_at": "2026-12-01T22:39:06Z",
+   "url": "https://github.com/pikionis/pikionis"
+  },
+  {
    "name": "site-monitor",
    "description": "Weekly Lighthouse and axe-core scan of every site on my Site Health dashboard, on a phone and on a desktop. An agent reads the results and opens pull requests with fixes.",
    "language": "JavaScript",
@@ -23,15 +32,6 @@
    "topics": [],
    "pushed_at": "2026-11-30T16:20:44Z",
    "url": "https://github.com/pikionis/onehublabs.com"
-  },
-  {
-   "name": "pikionis",
-   "description": "My GitHub profile. Its cards are SVG, drawn by one Python script from my contributions and projects, and refreshed every morning by a GitHub Action.",
-   "language": "Python",
-   "languages": [],
-   "topics": [],
-   "pushed_at": "2026-11-30T15:28:17Z",
-   "url": "https://github.com/pikionis/pikionis"
   },
   {
    "name": "Weather-Quick",

@@ -347,7 +347,10 @@ def repo(item, order):
 
 def readme(repos):
     """Rewrites the parts of README.md between its <!-- name:start --> and <!-- name:end --> marks."""
-    skills = "\n".join(f"- **{name}:** {line}" for name, line in PROFILE["skills"])
+    skills = "\n".join(
+        f"- **{name}:** {line}" if isinstance(line, str)
+        else f"- **{name}:**\n" + "\n".join(f"  - {item}" for item in line)
+        for name, line in PROFILE["skills"])
     what = "\n\n".join(PROFILE["what_i_do"]) + "\n\n" + skills
     cards = "\n".join(f'<a href="{r["url"]}"><img src="./cards/repo-{r["key"]}.svg" width="49.5%" '
                       f'alt="{escape(r["name"] + ": " + r["description"])}" /></a>' for r in repos)

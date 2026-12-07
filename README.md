@@ -11,17 +11,24 @@
 ### What I do
 
 <!-- what:start -->
-I'm a full-stack developer and product manager for e-commerce and product data. I take a product from the problem to production: I scope it, build the front end, back end and data pipelines, and run it.
+I'm an AI full-stack engineer and product engineer, specialised in web applications and e-commerce marketplaces. I take a product from the business idea and turn it into software: I scope it, design the system, build the front end, back end and data pipelines, and run it in production.
 
-Most recently I owned supplier feeds and marketplace integrations at DeinDeal, a Swiss marketplace: managing Channable, onboarding suppliers, building the Galaxus integration, and writing the code and tooling around them.
+Most recently I was the integration engineer between supplier data and the marketplace at DeinDeal, a Swiss marketplace. I managed Channable, the automation platform that ran the company's product data workflow, and worked with suppliers on onboarding and their business processes. In parallel, I wrote code to handle everything around it: pricing and price correction, product translation, product categorisation based on the Google taxonomy, competitor price scraping, and more.
 
-One example of how I work: product translation was a manual bottleneck outside my role, so I built an AI application that automates the whole process. It has translated 800,000+ products into four languages.
+With the help of AI, I managed a catalogue of 800,000+ products and automated the work around it, from translation into four languages to categorisation and pricing.
 
 - **Product:** scoping, prioritisation, stakeholder and supplier communication, shipping end to end.
-- **Front end:** React, Astro, TypeScript, Tailwind, GSAP scroll and SVG animation, design systems, three-language sites.
-- **Back end and data:** Laravel, PostgreSQL, queues, category matching, translation memory.
-- **Feeds and automation:** Channable, supplier feed sync over CSV, XML, FTP and SFTP, scheduled pipelines, scrapers, automated reporting, GitHub Actions.
-- **AI systems and agents:** model gateways with routing, retries, a circuit breaker and cost tracking; evals for mapping quality; embeddings with pgvector; agentic workflows, such as a site monitor whose agent opens pull requests with fixes.
+- **Front end:** React, Next.js, Astro, TypeScript, Tailwind; component architecture and design systems; state management and data fetching; performance and Core Web Vitals; accessibility (WCAG); SEO; testing with Vitest, Testing Library and Playwright; GSAP and SVG animation.
+- **Back end:** PHP (Laravel), Python, Node.js; PostgreSQL and MySQL; REST APIs; queues and background jobs; caching; system design for scale.
+- **DevOps:** CI/CD with GitHub Actions, Docker, Linux servers, monitoring.
+- **Data and feeds:** Channable, supplier feed sync over CSV, XML, FTP and SFTP, scheduled pipelines, scrapers, category matching, translation memory, automated reporting.
+- **AI engineering:**
+  - LLM applications on the Claude, OpenAI and Gemini APIs: prompt design, structured outputs, tool calling and streaming.
+  - Model gateways with routing between models, retries, fallbacks, a circuit breaker, caching and cost tracking.
+  - RAG and search: embeddings, pgvector, chunking, hybrid search and re-ranking.
+  - Evals: test sets and automated scoring for mapping, translation and categorisation quality, to compare prompts and models before shipping.
+  - Agents: agentic workflows with tools and MCP servers, such as a site monitor whose agent finds issues and opens pull requests with fixes.
+  - Production: batch processing at catalogue scale, rate limits, observability, and human review where quality matters.
 <!-- what:end -->
 
 ### What I'm building

@@ -1,12 +1,23 @@
 {
  "repos": [
   {
+   "name": "viva-payments-api",
+   "description": "Ένα μικρό ASP.NET Core Web API (.NET 10, C#) που δείχνει πώς χειρίζεται σωστά πληρωμές ένα σύστημα που μιλάει με τη Viva.com: idempotency, state machine, webhooks χωρίς υπογραφή, double-entry ledger, refunds και tests με CI.",
+   "language": "C#",
+   "languages": [
+    "C#"
+   ],
+   "topics": [],
+   "pushed_at": "2026-12-17T11:43:22Z",
+   "url": "https://github.com/pikionis/viva-payments-api"
+  },
+  {
    "name": "pikionis",
    "description": "My GitHub profile. Its cards are SVG, drawn by one Python script from my contributions and projects, and refreshed every morning by a GitHub Action.",
    "language": "Python",
    "languages": [],
    "topics": [],
-   "pushed_at": "2026-12-16T15:24:29Z",
+   "pushed_at": "2026-12-17T10:58:11Z",
    "url": "https://github.com/pikionis/pikionis"
   },
   {

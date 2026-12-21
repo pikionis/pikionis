@@ -34,8 +34,8 @@ With the help of AI, I managed a catalogue of 800,000+ products and automated th
 ### What I'm building
 
 <!-- repos:start -->
-<a href="https://github.com/pikionis/viva-payments-api"><img src="./cards/repo-viva-payments-api.svg" width="49.5%" alt="viva-payments-api: Ένα μικρό ASP.NET Core Web API (.NET 10, C#) που δείχνει πώς χειρίζεται σωστά πληρωμές ένα σύστημα που μιλάει με τη Viva.com: idempotency, state machine, webhooks χωρίς υπογραφή, double-entry ledger, refunds και tests με CI." /></a>
 <a href="https://github.com/pikionis/site-monitor"><img src="./cards/repo-site-monitor.svg" width="49.5%" alt="site-monitor: Checks every site on my Site Health dashboard each Monday, on a phone and on a desktop. An agent reads the results and opens pull requests with fixes." /></a>
+<a href="https://github.com/pikionis/viva-payments-api"><img src="./cards/repo-viva-payments-api.svg" width="49.5%" alt="viva-payments-api: Ένα μικρό ASP.NET Core Web API (.NET 10, C#) που δείχνει πώς χειρίζεται σωστά πληρωμές ένα σύστημα που μιλάει με τη Viva.com: idempotency, state machine, webhooks χωρίς υπογραφή, double-entry ledger, refunds και tests με CI." /></a>
 <a href="https://github.com/pikionis/arogikos"><img src="./cards/repo-arogikos.svg" width="49.5%" alt="arogikos: Website for a learning-support centre in Kos. Server-rendered Laravel and Blade, its own design system, self-hosted fonts, GDPR-friendly." /></a>
 <a href="https://github.com/pikionis/onehublabs.com"><img src="./cards/repo-onehublabs-com.svg" width="49.5%" alt="onehublabs.com: onehublabs.com, my own site. Astro and GSAP, three languages, a scroll-told career story, and a GitHub terrain built from my contributions." /></a>
 <a href="https://github.com/pikionis/Weather-Quick"><img src="./cards/repo-weather-quick.svg" width="49.5%" alt="Weather-Quick: A new repository. Its description is on the way." /></a>

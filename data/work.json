@@ -6,7 +6,7 @@
    "language": "Python",
    "languages": [],
    "topics": [],
-   "pushed_at": "2026-12-21T11:49:44Z",
+   "pushed_at": "2026-12-22T11:38:12Z",
    "url": "https://github.com/pikionis/pikionis"
   },
   {
@@ -100,15 +100,6 @@
    "topics": [],
    "pushed_at": "2026-11-20T00:25:29Z",
    "url": "https://github.com/pikionis/feedgenix.com"
-  },
-  {
-   "name": "van-life",
-   "description": "Warning: Vite enforces using jsx syntax inside jsx/tsx files, so it will complain about that. Solution: rename .js files to .jsx :)",
-   "language": "JavaScript",
-   "languages": [],
-   "topics": [],
-   "pushed_at": "2025-07-13T18:39:37Z",
-   "url": "https://github.com/pikionis/van-life"
   },
   {
    "name": "practise",
